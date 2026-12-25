@@ -115,7 +115,7 @@ form.onsubmit = e => {
   if (check(2)) return fail(check(2));
   const f = data();
   const text = `Olá! Quero pedir um horário.\nNome: ${f.get('nome').trim()}\nServiços: ${picked().map(i => i.value).join(', ')}\nData: ${f.get('dia')}\nHorário: ${f.get('hora')}\nTotal: R$ ${total()}\nObservação: ${f.get('obs').trim() || 'nenhuma'}${ref ? '\nReferência: foto "' + ref + '" do site' : ''}`;
-  location.href = 'https://wa.me/5588988039478?text=' + encodeURIComponent(text);
+  location.href = 'https://wa.me/5588999020134?text=' + encodeURIComponent(text);
   form.dispatchEvent(new Event('sent'));
 };
 
