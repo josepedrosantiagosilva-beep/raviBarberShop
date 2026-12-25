@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ravy Barbershop | Barbearia em Quixadá, CE</title>
+<meta name="description" content="Corte, barba e sobrancelha em Quixadá, CE. Escolha serviço, dia e horário e envie pelo WhatsApp.">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:title" content="Ravy Barbershop: o estilo é seu, a assinatura é Ravy">
+<!-- Depois de publicar, use o endereço completo: https://SEU-DOMINIO/images/capa.jpg -->
+<meta property="og:image" content="images/capa.jpg">
+<meta property="og:description" content="Corte, barba e sobrancelha em Quixadá, CE. Agende pelo WhatsApp.">
+<link rel="icon" href="images/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/motion.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Ravy Barbershop","telephone":"+5588988039478","address":{"@type":"PostalAddress","streetAddress":"Rua Doutor Batista de Queiroz, 154","addressLocality":"Quixadá","addressRegion":"CE","addressCountry":"BR"},"openingHours":"Mo-Sa 08:00-18:00"}</script>
+<script>try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&(location.protocol==='file:'||location.search.includes('intro')||!sessionStorage.getItem('ravy'))){const c=document.documentElement.classList;c.add('intro','wait');setTimeout(()=>c.remove('intro','wait'),8000)}}catch(e){}</script>
+</head>
+<body>
+<div id="intro"><div class="strips"><i style="--n:0"><img src="images/verde.webp" alt=""></i><i style="--n:1"><img src="images/roxo.webp" alt=""></i><i class="core" style="--n:2"><video src="video/v1.mp4" poster="video/v1.jpg" autoplay muted loop playsinline></video></i><i style="--n:3"><img src="images/laranja.webp" alt=""></i><i style="--n:4"><img src="images/tattoo.webp" alt=""></i></div><div class="title"><p>RAVY</p><span>O estilo é seu. A assinatura é Ravy.</span></div><button type="button">Pular</button></div>
+<header class="top" id="top">
+  <a class="brand" href="#inicio"><img src="images/logo.jpg" alt="" width="44" height="44">Ravy</a>
+  <button id="mb" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu"><a href="#agendar">Serviços</a><a href="#galeria">Trabalhos</a><a href="#visite">Contato</a><a class="btn" href="#agendar">Agendar</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div>
+    <h1><span>O estilo é seu.</span> <span>A assinatura é Ravy.</span></h1>
+    <p class="lead">Barbearia em Quixadá, CE. Degradê, barba e acabamento, um cliente de cada vez.</p>
+    <div class="row"><a class="btn" href="#agendar">Agendar horário</a><a class="btn alt" href="#galeria">Ver trabalhos</a></div>
+    <p class="status" id="status">Segunda a sábado, das 8h às 18h</p>
+    
+  </div>
+  <div class="mirror"><video autoplay muted loop playsinline poster="video/v1.jpg" src="video/v1.mp4"></video></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div></div></div>
+
+<section class="band">
+  <h2>Estilo não se segue. Se constrói.</h2>
+  <div class="cols">
+    <div><h3>Ambiente</h3><p>Espelhos, luz e atmosfera pensados para o seu momento.</p></div>
+    <div><h3>Técnica</h3><p>Degradês, linhas e transições com acabamento limpo.</p></div>
+    <div><h3>Assinatura</h3><p>Cada corte sai com a identidade de quem senta na cadeira.</p></div>
+  </div>
+</section>
+
+<section id="agendar">
+  <h2>Monte seu atendimento</h2>
+  <p class="sub">Três passos rápidos. O barbeiro confirma o horário pelo WhatsApp.</p>
+  <form id="form" class="book" novalidate>
+    <ol class="steps"><li><button type="button" aria-current="step">1. Serviços</button></li><li><button type="button">2. Data</button></li><li><button type="button">3. Confirmar</button></li></ol>
+    <fieldset class="step" tabindex="-1"><legend>O que vamos fazer?</legend><div class="svc"><label><input type="checkbox" name="s" value="Corte" data-p="20"><span><i class="ic"><img class="" src="images/t/clipper.webp" alt=""></i>Corte<b>R$ 20</b></span></label><label><input type="checkbox" name="s" value="Barba" data-p="12"><span><i class="ic"><i class="rz"><img class="blade" src="images/t/razor-b.webp" alt=""><img class="" src="images/t/razor-h.webp" alt=""></i></i>Barba<b>R$ 12</b></span></label><label><input type="checkbox" name="s" value="Cavanhaque e bigode" data-p="5"><span><i class="ic"><i class="sc"><img class="a" src="images/t/sa.webp" alt=""><img class="b" src="images/t/sb.webp" alt=""></i></i>Cavanhaque e bigode<b>R$ 5</b></span></label><label><input type="checkbox" name="s" value="Sobrancelha" data-p="3"><span><i class="ic"><img class="" src="images/t/comb.webp" alt=""></i>Sobrancelha<b>R$ 3</b></span></label></div></fieldset>
+    <fieldset class="step" tabindex="-1" hidden><legend>Quando você vem?</legend>
+      <div class="chips days" id="days"></div>
+      <div id="slot" hidden>
+        <div class="chips period"><label><input type="radio" name="per" value="am" checked><span>Manhã</span></label><label><input type="radio" name="per" value="pm"><span>Tarde</span></label></div>
+        <div class="chips" id="times"></div>
+      </div>
+    </fieldset>
+    <fieldset class="step" tabindex="-1" hidden><legend>Confira e envie</legend>
+      <div class="confirm">
+        <div><label class="field">Seu nome<input name="nome" autocomplete="name" maxlength="60"></label>
+          <details><summary>Adicionar observação</summary><label class="field">Observação<input name="obs" maxlength="200"></label></details></div>
+        <div class="ticket"><ul id="items"></ul><p id="when"></p><p class="tot">Total<b id="total">R$ 0</b></p></div>
+      </div>
+    </fieldset>
+    <p id="msg" role="alert"></p>
+    <div class="actions"><button type="button" id="back" hidden>Voltar</button><p id="sum" aria-live="polite">Nenhum serviço ainda</p><button class="btn" id="go">Continuar</button></div>
+  </form>
+</section>
+
+<section id="galeria">
+  <h2>Saiu da cadeira assim</h2>
+  <p class="sub">Trabalhos feitos aqui. Toque em uma foto e escolha “Quero esse”.</p>
+  <div class="grid">
+    <button class="shot" data-c="#35f07f"><img src="images/verde.webp" alt="Degradê com acabamento na nuca" loading="lazy"><span>Acabamento na nuca</span></button>
+    <button class="shot" data-c="#29c5ff"><img src="images/tattoo.webp" alt="Corte baixo com risco lateral" loading="lazy"><span>Baixo com risco</span></button>
+    <button class="shot" data-c="#ff4234"><img src="images/laranja.webp" alt="Corte curto com degradê" loading="lazy"><span>Curto com degradê</span></button>
+    <button class="shot" data-c="#a56bff"><img src="images/roxo.webp" alt="Degradê com cabelo penteado" loading="lazy"><span>Degradê penteado</span></button>
+    <div class="shot"><video muted loop playsinline preload="none" poster="video/v2.jpg" src="video/v2.mp4" id="v2"></video><span>Em movimento</span></div>
+    <button class="shot" data-c="#ff4234"><img src="images/espelho.webp" alt="Degradê concluído diante do espelho" loading="lazy"><span>Direto no espelho</span></button>
+  </div>
+</section>
+
+<section class="visit" id="visite">
+  <div><h2>Quixadá, Ceará</h2>
+    <p class="addr">Rua Doutor Batista de Queiroz, 154</p>
+    <a class="btn" href="https://wa.me/5588988039478" target="_blank" rel="noopener">Conversar no WhatsApp</a> <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Doutor%20Batista%20de%20Queiroz%2C%20154%2C%20Quixad%C3%A1%20-%20CE">Como chegar</a>
+    <p class="sub">+55 88 98803-9478</p></div>
+  <dl><div id="wk"><dt>Segunda a sábado</dt><dd>08:00 às 18:00</dd></div><div id="sun"><dt>Domingo</dt><dd>Fechado</dd></div></dl>
+  <div class="map">
+    <iframe title="Mapa: Rua Doutor Batista de Queiroz, 154, Quixadá" src="https://www.google.com/maps?q=Rua%20Doutor%20Batista%20de%20Queiroz%2C%20154%2C%20Quixad%C3%A1%20-%20CE&amp;z=17&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Doutor%20Batista%20de%20Queiroz%2C%20154%2C%20Quixad%C3%A1%20-%20CE" target="_blank" rel="noopener" aria-label="Abrir no Google Maps"></a>
+  </div>
+</section>
+</main>
+<footer><p class="mark" aria-hidden="true">RAVY</p><p>© <span id="yr"></span> Ravy Barbershop, Quixadá, CE</p></footer>
+<a class="bar btn" id="bar" href="#agendar">Agendar horário</a>
+<dialog id="lb" aria-label="Foto ampliada"><img id="lbi" alt=""><div><button id="prev">Anterior</button><button id="close">Fechar</button><button id="want" class="btn">Quero esse</button><button id="next">Próxima</button></div></dialog>
+<script src="js/main.js"></script>
+<script src="js/barber.js"></script>
+<script src="js/bancada.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
